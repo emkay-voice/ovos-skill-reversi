@@ -1,0 +1,153 @@
+{
+ "lang": "nb",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "et parti reversi"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "emkay_first": [
+  "du begynner",
+  "begynn du",
+  "emkay begynner"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg si"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "status",
+  "hvordan går det"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hva gjorde du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "hint": [
+  "et tips",
+  "gi meg et tips",
+  "hjelp meg",
+  "foreslå et trekk"
+ ],
+ "moves_q": [
+  "hvor kan jeg legge",
+  "hvor får jeg legge",
+  "hvilke felt kan jeg bruke",
+  "trekkene mine"
+ ],
+ "undo": [
+  "angre",
+  "ta tilbake",
+  "gå tilbake"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du legger svart og begynner; Emkay legger hvit. Feltene heter som i sjakk: kolonne a til h, rad 1 til 8 - si d3.",
+  "Legg en brikke slik at en eller flere av Emkays brikker ligger på en rett linje mellom den og en av dine - vannrett, loddrett eller på skrå. De brikkene snus.",
+  "Hvert trekk må snu minst én brikke. Kan du ikke det, melder du pass - og det gjør Emkay også når den ikke kan.",
+  "Når ingen kan legge, er spillet slutt: flest brikker vinner.",
+  "På et ekte brett: legg Emkays brikke og snu brikkene den sier. Spør hvor du kan legge, si angre, eller be om et tips."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Velkommen til Reversi!",
+  "welcome_back": "Velkommen tilbake til Reversi.",
+  "bye": "Spillet er lagret. Si spill reversi for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Du legger svart, jeg legger hvit. Feltene heter som i sjakk - si d3. Hver brikke du legger, må snu noen av mine, som ligger på linje mellom den og en av dine. Spiller du på et ekte brett? Legg da brikkene mine og snu dem jeg sier.",
+  "i_start": "Jeg begynner.",
+  "your_turn": "Din tur.",
+  "you_place": "Du legger på {sq} og snur {flips}.",
+  "i_place": "Jeg legger på {sq} og snur {flips}.",
+  "you_pass": "Du kan ikke legge noe sted, så du melder pass.",
+  "i_pass": "Jeg kan ikke legge noe sted, så jeg melder pass.",
+  "you_win": "{you} mot {me} - du vinner! Godt spilt! Si nytt spill for et til.",
+  "i_win": "{me} mot {you} - jeg vinner. Godt spill! Si nytt spill for et til.",
+  "draw": "{you} hver - det blir uavgjort.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "say_square": "Si et felt, for eksempel d3.",
+  "taken": "Det ligger allerede en brikke på {sq}.",
+  "no_flip": "{sq} snur ingen brikker - prøv et annet felt.",
+  "can_place": "Du kan legge på {squares}.",
+  "hint_sq": "Prøv {sq}.",
+  "undone": "Jeg tok tilbake det siste trekket ditt og mitt.",
+  "nothing_to_undo": "Det er ikke noe å ta tilbake.",
+  "help": "Si feltet du legger på, som i sjakk - d3. Spør hvor du kan legge, hvor mange brikker vi har eller hva trekket mitt var; si angre for å ta tilbake et trekk, eller be om et tips."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vant!",
+  "lost": "Emkay vant",
+  "draw": "Uavgjort"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi mot Emkay med stemmen. Feltene heter som i sjakk, så et trekk er bare \"d3\" - og Emkay sier hvilke brikker den snur. Lett, normal eller vanskelig. Spill på skjermen eller på ditt eget brett - legg og snu Emkays brikker slik den sier. Si \"spill reversi\".",
+  "examples": [
+   "spill reversi",
+   "d3",
+   "c fire",
+   "hvor kan jeg legge",
+   "hva var trekket ditt",
+   "gi meg et tips",
+   "angre",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "discs": "Brikker (du – Emkay)"
+ }
+}

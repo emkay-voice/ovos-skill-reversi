@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi mot Emkay med rösten. Rutorna heter som i schack, så ett drag är bara \"d3\" - och Emkay säger vilka brickor den vänder. Lätt, normal eller svår. Spela på skärmen eller på ditt eget bräde - lägg och vänd Emkays brickor som den säger. Säg \"spela reversi\".",
+  "examples": [
+    "spela reversi",
+    "d3",
+    "c fyra",
+    "var kan jag lägga",
+    "vad var ditt drag",
+    "ge mig ett tips",
+    "ångra",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

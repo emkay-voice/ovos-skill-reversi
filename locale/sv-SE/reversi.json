@@ -1,0 +1,153 @@
+{
+ "lang": "sv",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "ett parti reversi"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "emkay_first": [
+  "du börjar",
+  "börja du",
+  "emkay börjar"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga"
+ ],
+ "status_q": [
+  "hur många brickor",
+  "ställningen",
+  "status",
+  "hur går det"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "hint": [
+  "ett tips",
+  "ge mig ett tips",
+  "hjälp mig",
+  "föreslå ett drag"
+ ],
+ "moves_q": [
+  "var kan jag lägga",
+  "var får jag lägga",
+  "vilka rutor kan jag använda",
+  "mina drag"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "backa"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du lägger svart och börjar; Emkay lägger vit. Rutorna heter som i schack: kolumn a till h, rad 1 till 8 - säg d3.",
+  "Lägg en bricka så att en eller flera av Emkays brickor ligger på en rak linje mellan den och en av dina - vågrätt, lodrätt eller snett. De brickorna vänds.",
+  "Varje drag måste vända minst en bricka. Kan du inte det, passar du - och det gör Emkay också när den inte kan.",
+  "När ingen kan lägga är spelet slut: flest brickor vinner.",
+  "På ett riktigt bräde: lägg Emkays bricka och vänd de brickor den säger. Fråga var du kan lägga, säg ångra, eller be om ett tips."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Välkommen till Reversi!",
+  "welcome_back": "Välkommen tillbaka till Reversi.",
+  "bye": "Spelet är sparat. Säg spela reversi för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "intro_rules": "Du lägger svart, jag lägger vit. Rutorna heter som i schack - säg d3. Varje bricka du lägger måste vända några av mina, som ligger på linje mellan den och en av dina. Spelar du på ett riktigt bräde? Lägg då mina brickor och vänd dem jag säger.",
+  "i_start": "Jag börjar.",
+  "your_turn": "Din tur.",
+  "you_place": "Du lägger på {sq} och vänder {flips}.",
+  "i_place": "Jag lägger på {sq} och vänder {flips}.",
+  "you_pass": "Du kan inte lägga någonstans, så du passar.",
+  "i_pass": "Jag kan inte lägga någonstans, så jag passar.",
+  "you_win": "{you} mot {me} - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "i_win": "{me} mot {you} - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "draw": "{you} var - det blir oavgjort.",
+  "status": "Du har {you} brickor, jag har {me}.",
+  "say_square": "Säg en ruta, till exempel d3.",
+  "taken": "Det ligger redan en bricka på {sq}.",
+  "no_flip": "{sq} vänder inga brickor - prova en annan ruta.",
+  "can_place": "Du kan lägga på {squares}.",
+  "hint_sq": "Prova {sq}.",
+  "undone": "Jag tog tillbaka ditt senaste drag och mitt.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka.",
+  "help": "Säg rutan du lägger på, som i schack - d3. Fråga var du kan lägga, hur många brickor vi har eller vad mitt drag var; säg ångra för att ta tillbaka ett drag, eller be om ett tips."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Oavgjort"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi mot Emkay med rösten. Rutorna heter som i schack, så ett drag är bara \"d3\" - och Emkay säger vilka brickor den vänder. Lätt, normal eller svår. Spela på skärmen eller på ditt eget bräde - lägg och vänd Emkays brickor som den säger. Säg \"spela reversi\".",
+  "examples": [
+   "spela reversi",
+   "d3",
+   "c fyra",
+   "var kan jag lägga",
+   "vad var ditt drag",
+   "ge mig ett tips",
+   "ångra",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "discs": "Brickor (du – Emkay)"
+ }
+}

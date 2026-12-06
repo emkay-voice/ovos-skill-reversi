@@ -1,0 +1,152 @@
+{
+ "lang": "pt",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "uma partida de reversi"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "começas tu",
+  "começa tu",
+  "emkay começa"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que digo"
+ ],
+ "status_q": [
+  "quantas peças",
+  "resultado",
+  "situação",
+  "como estou"
+ ],
+ "repeat": [
+  "repete",
+  "diz outra vez",
+  "o que fizeste",
+  "qual foi a tua jogada",
+  "a tua jogada"
+ ],
+ "hint": [
+  "uma dica",
+  "dá-me uma dica",
+  "ajuda-me",
+  "sugere uma jogada"
+ ],
+ "moves_q": [
+  "onde posso pôr",
+  "onde posso jogar",
+  "que casas posso usar",
+  "as minhas jogadas"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "para o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Tu pões as pretas e começas; a Emkay põe as brancas. As casas têm nome como no xadrez: coluna a a h, fila 1 a 8 - diz d3.",
+  "Põe uma peça de forma que uma ou mais peças da Emkay fiquem em linha reta entre ela e uma peça tua - na horizontal, na vertical ou na diagonal. Essas peças são viradas.",
+  "Cada jogada tem de virar pelo menos uma peça. Se não puderes, passas - e a Emkay também, quando não puder.",
+  "Quando ninguém puder pôr, o jogo acaba: ganha quem tiver mais peças.",
+  "Num tabuleiro a sério: põe a peça da Emkay e vira as que ela disser. Pergunta onde podes pôr, diz desfazer, ou pede uma dica."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Bem-vindo ao Reversi!",
+  "welcome_back": "Bem-vindo de volta ao Reversi.",
+  "bye": "O jogo está guardado. Diz jogar reversi para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "intro_rules": "Tu pões as pretas, eu as brancas. As casas têm nome como no xadrez - diz d3. Cada peça que pões tem de virar algumas das minhas, em linha entre ela e uma das tuas. Estás a jogar num tabuleiro a sério? Então põe as minhas peças e vira as que eu disser.",
+  "i_start": "Começo eu.",
+  "your_turn": "A tua vez.",
+  "you_place": "Pões em {sq} e viras {flips}.",
+  "i_place": "Ponho em {sq} e viro {flips}.",
+  "you_pass": "Não podes pôr em lado nenhum, por isso passas.",
+  "i_pass": "Não posso pôr em lado nenhum, por isso passo.",
+  "you_win": "{you} a {me} - ganhas tu! Muito bem jogado! Diz novo jogo para outro.",
+  "i_win": "{me} a {you} - ganho eu. Bom jogo! Diz novo jogo para outro.",
+  "draw": "{you} a {you} - é empate.",
+  "status": "Tu tens {you} peças, eu tenho {me}.",
+  "say_square": "Diz uma casa, por exemplo d3.",
+  "taken": "Já há uma peça em {sq}.",
+  "no_flip": "{sq} não vira nenhuma peça - experimenta outra casa.",
+  "can_place": "Podes pôr em {squares}.",
+  "hint_sq": "Experimenta {sq}.",
+  "undone": "Voltei atrás a tua última jogada e a minha.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "help": "Diz a casa onde pões, como no xadrez - d3. Pergunta onde podes pôr, quantas peças temos ou qual foi a minha jogada; diz desfazer para voltar uma jogada atrás, ou pede uma dica."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "A tua vez",
+  "won": "Ganhaste!",
+  "lost": "A Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi contra a Emkay com a voz. As casas têm nome como no xadrez, por isso uma jogada é só \"d3\" - e a Emkay diz que peças vira. Fácil, normal ou difícil. Joga no ecrã ou no teu próprio tabuleiro - põe e vira as peças da Emkay como ela disser. Diz \"jogar reversi\".",
+  "examples": [
+   "jogar reversi",
+   "d3",
+   "c quatro",
+   "onde posso pôr",
+   "qual foi a tua jogada",
+   "dá-me uma dica",
+   "desfazer",
+   "mostra as regras"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está a decorrer.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "discs": "Peças (tu – Emkay)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi mod Emkay med stemmen. Felterne hedder som i skak, så et træk er bare \"d3\" - og Emkay siger, hvilke brikker den vender. Let, normal eller svær. Spil på skærmen eller på dit eget bræt - læg og vend Emkays brikker, som den siger. Sig \"spil reversi\".",
+  "examples": [
+    "spil reversi",
+    "d3",
+    "c fire",
+    "hvor kan jeg lægge",
+    "hvad var dit træk",
+    "giv mig et tip",
+    "fortryd",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

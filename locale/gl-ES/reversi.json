@@ -1,0 +1,152 @@
+{
+ "lang": "gl",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "unha partida de reversi"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "comezas ti",
+  "comeza ti",
+  "emkay comeza"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que dicir"
+ ],
+ "status_q": [
+  "cantas fichas",
+  "marcador",
+  "estado",
+  "como vou"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "que fixeches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "hint": [
+  "unha pista",
+  "dáme unha pista",
+  "axúdame",
+  "suxire unha xogada"
+ ],
+ "moves_q": [
+  "onde podo poñer",
+  "onde podo xogar",
+  "que casas podo usar",
+  "as miñas xogadas"
+ ],
+ "undo": [
+  "desfacer",
+  "atrás"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Ti pos as negras e comezas; Emkay pon as brancas. As casas chámanse como no xadrez: columna a a h, fila 1 a 8 - di d3.",
+  "Pon unha ficha de xeito que unha ou máis fichas de Emkay queden en liña recta entre ela e unha ficha túa - en horizontal, en vertical ou en diagonal. Esas fichas dánse a volta.",
+  "Cada xogada ten que darlle a volta polo menos a unha ficha. Se non podes, pasas - e Emkay tamén, cando non pode.",
+  "Cando ninguén pode poñer, a partida remata: gaña quen teña máis fichas.",
+  "Nun taboleiro de verdade: pon a ficha de Emkay e dálle a volta ás que diga. Pregunta onde podes poñer, di desfacer, ou pide unha pista."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Benvido ao Reversi!",
+  "welcome_back": "Benvido de novo ao Reversi.",
+  "bye": "A partida está gardada. Di xoga ao reversi para continuar.",
+  "list": "{items} e {last}",
+  "none": "ningunha",
+  "intro_rules": "Ti pos as negras, eu as brancas. As casas chámanse como no xadrez - di d3. Cada ficha que pos ten que darlle a volta a algunhas das miñas, en liña entre ela e unha das túas. Xogas nun taboleiro de verdade? Entón pon as miñas fichas e dálle a volta ás que eu diga.",
+  "i_start": "Comezo eu.",
+  "your_turn": "Tócache.",
+  "you_place": "Pos en {sq} e dás a volta a {flips}.",
+  "i_place": "Poño en {sq} e dou a volta a {flips}.",
+  "you_pass": "Non podes poñer en ningures, así que pasas.",
+  "i_pass": "Non podo poñer en ningures, así que paso.",
+  "you_win": "{you} a {me} - gañas ti! Ben xogado! Di xogo novo para outra.",
+  "i_win": "{me} a {you} - gaño eu. Boa partida! Di xogo novo para outra.",
+  "draw": "{you} a {you} - é empate.",
+  "status": "Ti tes {you} fichas, eu teño {me}.",
+  "say_square": "Di unha casa, por exemplo d3.",
+  "taken": "En {sq} xa hai unha ficha.",
+  "no_flip": "{sq} non lle dá a volta a ningunha ficha - proba outra casa.",
+  "can_place": "Podes poñer en {squares}.",
+  "hint_sq": "Proba {sq}.",
+  "undone": "Retirei a túa última xogada e a miña.",
+  "nothing_to_undo": "Non hai nada que desfacer.",
+  "help": "Di a casa onde pos, como no xadrez - d3. Pregunta onde podes poñer, cantas fichas temos ou cal foi a miña xogada; di desfacer para retirar unha xogada, ou pide unha pista."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "your_turn": "Tócache",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi contra Emkay coa voz. As casas chámanse como no xadrez, así que unha xogada é só \"d3\" - e Emkay di a que fichas lles dá a volta. Fácil, normal ou difícil. Xoga na pantalla ou no teu taboleiro - pon e dálle a volta ás fichas de Emkay como diga. Di \"xoga ao reversi\".",
+  "examples": [
+   "xoga ao reversi",
+   "d3",
+   "c catro",
+   "onde podo poñer",
+   "cal foi a túa xogada",
+   "dáme unha pista",
+   "desfacer",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "discs": "Fichas (ti – Emkay)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi contra l'Emkay amb la veu. Les caselles es diuen com als escacs, així que una jugada és només \"d3\" - i l'Emkay diu quines fitxes gira. Fàcil, normal o difícil. Juga a la pantalla o al teu tauler - posa i gira les fitxes de l'Emkay com digui. Digues \"juga a reversi\".",
+  "examples": [
+    "juga a reversi",
+    "d3",
+    "c quatre",
+    "on puc posar",
+    "quina ha estat la teva jugada",
+    "dona'm una pista",
+    "desfés",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

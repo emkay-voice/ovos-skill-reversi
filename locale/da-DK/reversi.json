@@ -1,0 +1,178 @@
+{
+ "lang": "da",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "et spil reversi"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "nemt",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "hård"
+  ]
+ },
+ "emkay_first": [
+  "du starter",
+  "du begynder",
+  "emkay starter"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg sige"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "status",
+  "hvordan går det"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad gjorde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "hint": [
+  "et tip",
+  "giv mig et tip",
+  "hjælp mig",
+  "foreslå et træk",
+  "hvad skal jeg gøre"
+ ],
+ "moves_q": [
+  "hvor kan jeg lægge",
+  "hvor må jeg lægge",
+  "hvilke felter kan jeg bruge",
+  "mine træk"
+ ],
+ "undo": [
+  "fortryd",
+  "tag det tilbage",
+  "tag trækket tilbage",
+  "gå tilbage"
+ ],
+ "quit": [
+  "stop med at spille",
+  "stop spillet",
+  "jeg vil stoppe",
+  "sæt spillet på pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "fra begyndelsen",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du lægger sort og begynder; Emkay lægger hvid. Felterne hedder som i skak: kolonne a til h, række 1 til 8 - sig d3.",
+  "Læg en brik, så en eller flere af Emkays brikker ligger på en lige linje mellem den og en af dine - vandret, lodret eller på skrå. De brikker vendes til din farve.",
+  "Hvert træk skal vende mindst én brik. Kan du ikke det, melder du pas - og det gør Emkay også, når den ikke kan.",
+  "Når ingen af jer kan lægge, er spillet slut: flest brikker vinder.",
+  "På et rigtigt bræt: læg Emkays brik og vend de brikker, den siger. Spørg hvor du kan lægge, sig fortryd, eller bed om et tip."
+ ],
+ "spoken": [
+  [
+   "be",
+   "b"
+  ],
+  [
+   "se",
+   "c"
+  ],
+  [
+   "de",
+   "d"
+  ],
+  [
+   "ge",
+   "g"
+  ],
+  [
+   "hå",
+   "h"
+  ]
+ ],
+ "say": {
+  "intro": "Velkommen til Reversi!",
+  "welcome_back": "Velkommen tilbage til Reversi.",
+  "bye": "Spillet er gemt. Sig spil reversi for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Du lægger sort, jeg lægger hvid. Felterne hedder som i skak - sig d3. Hver brik du lægger, skal vende nogle af mine, der ligger på linje mellem den og en af dine. Spiller du på et rigtigt bræt? Så læg mine brikker og vend dem, jeg siger.",
+  "i_start": "Jeg begynder.",
+  "your_turn": "Din tur.",
+  "you_place": "Du lægger på {sq} og vender {flips}.",
+  "i_place": "Jeg lægger på {sq} og vender {flips}.",
+  "you_pass": "Du kan ikke lægge nogen steder, så du melder pas.",
+  "i_pass": "Jeg kan ikke lægge nogen steder, så jeg melder pas.",
+  "you_win": "{you} mod {me} - du vinder! Godt spillet! Sig nyt spil for et til.",
+  "i_win": "{me} mod {you} - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "draw": "{you} hver - det er uafgjort.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "say_square": "Sig et felt, for eksempel d3.",
+  "taken": "Der ligger allerede en brik på {sq}.",
+  "no_flip": "{sq} vender ingen brikker - prøv et andet felt.",
+  "can_place": "Du kan lægge på {squares}.",
+  "hint_sq": "Prøv {sq}.",
+  "undone": "Jeg tog dit sidste træk og mit tilbage.",
+  "nothing_to_undo": "Der er ikke noget at tage tilbage.",
+  "help": "Sig det felt, du lægger på, som i skak - d3. Spørg hvor du kan lægge, hvor mange brikker vi har, eller hvad mit træk var; sig fortryd for at tage et træk tilbage, eller bed om et tip."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi mod Emkay med stemmen. Felterne hedder som i skak, så et træk er bare \"d3\" - og Emkay siger, hvilke brikker den vender. Let, normal eller svær. Spil på skærmen eller på dit eget bræt - læg og vend Emkays brikker, som den siger. Sig \"spil reversi\".",
+  "examples": [
+   "spil reversi",
+   "d3",
+   "c fire",
+   "hvor kan jeg lægge",
+   "hvad var dit træk",
+   "giv mig et tip",
+   "fortryd",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "discs": "Brikker (dig – Emkay)"
+ }
+}

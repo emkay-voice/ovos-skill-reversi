@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi contra Emkay coa voz. As casas chámanse como no xadrez, así que unha xogada é só \"d3\" - e Emkay di a que fichas lles dá a volta. Fácil, normal ou difícil. Xoga na pantalla ou no teu taboleiro - pon e dálle a volta ás fichas de Emkay como diga. Di \"xoga ao reversi\".",
+  "examples": [
+    "xoga ao reversi",
+    "d3",
+    "c catro",
+    "onde podo poñer",
+    "cal foi a túa xogada",
+    "dáme unha pista",
+    "desfacer",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

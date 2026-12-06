@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "Het spel",
+ "reversi.none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+ "reversi.playing": "Het spel is nu bezig.",
+ "reversi.play": "Speel op het apparaat",
+ "reversi.started": "Het begint op het apparaat.",
+ "reversi.reset": "Opnieuw beginnen",
+ "reversi.was_reset": "Het bewaarde spel is weg.",
+ "reversi.confirm_reset": "Het bewaarde spel weggooien?",
+ "reversi.stop": "Stop het spel",
+ "reversi.settings": "Instellingen",
+ "reversi.pictures": "Afbeeldingen tonen",
+ "reversi.layout": "Schermstand",
+ "reversi.layout_auto": "Zoals het scherm staat",
+ "reversi.layout_portrait": "Staand",
+ "reversi.layout_landscape": "Liggend",
+ "reversi.discs": "Schijven (jij – Emkay)",
+ "reversi.intro": "Reversi tegen Emkay met je stem. De velden heten zoals bij schaken, dus een zet is gewoon \"d3\" - en Emkay zegt welke schijven hij omdraait. Makkelijk, normaal of moeilijk. Speel op het scherm of op je eigen bord - leg en draai de schijven van Emkay zoals hij zegt. Zeg \"speel reversi\".",
+ "reversi.rules": "Regels • Jij legt zwart en begint; Emkay legt wit. De velden heten zoals bij schaken: kolom a tot h, rij 1 tot 8 - zeg d3. • Leg een schijf zo dat een of meer schijven van Emkay op een rechte lijn tussen die schijf en een van jouw schijven liggen - horizontaal, verticaal of schuin. Die schijven worden omgedraaid. • Elke zet moet minstens één schijf omdraaien. Kun je dat niet, dan pas je - en Emkay ook, als hij niet kan. • Kan niemand meer leggen, dan is het spel voorbij: de meeste schijven wint. • Op een echt bord: leg de schijf van Emkay en draai de schijven om die hij zegt. Vraag waar je kunt leggen, zeg terug, of vraag om een tip."
+}

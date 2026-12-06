@@ -1,0 +1,153 @@
+{
+ "lang": "es",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "una partida de reversi"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "empiezas tú",
+  "empieza tú",
+  "emkay empieza"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que decir"
+ ],
+ "status_q": [
+  "cuántas fichas",
+  "marcador",
+  "estado",
+  "cómo voy"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "qué has hecho",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "hint": [
+  "una pista",
+  "dame una pista",
+  "ayúdame",
+  "sugiere una jugada"
+ ],
+ "moves_q": [
+  "dónde puedo poner",
+  "dónde puedo jugar",
+  "qué casillas puedo usar",
+  "mis jugadas"
+ ],
+ "undo": [
+  "deshacer",
+  "deshaz",
+  "atrás"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Tú pones negras y empiezas; Emkay pone blancas. Las casillas se llaman como en el ajedrez: columna a a h, fila 1 a 8 - di d3.",
+  "Pon una ficha de modo que una o más fichas de Emkay queden en línea recta entre ella y una ficha tuya - en horizontal, en vertical o en diagonal. Esas fichas se dan la vuelta.",
+  "Cada jugada debe dar la vuelta al menos a una ficha. Si no puedes, pasas - y Emkay también, cuando no puede.",
+  "Cuando nadie puede poner, la partida termina: gana quien tenga más fichas.",
+  "En un tablero de verdad: pon la ficha de Emkay y da la vuelta a las que diga. Pregunta dónde puedes poner, di deshacer, o pide una pista."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "¡Bienvenido al Reversi!",
+  "welcome_back": "Bienvenido de nuevo al Reversi.",
+  "bye": "La partida está guardada. Di juega al reversi para seguir.",
+  "list": "{items} y {last}",
+  "none": "ninguna",
+  "intro_rules": "Tú pones negras, yo blancas. Las casillas se llaman como en el ajedrez - di d3. Cada ficha que pones debe dar la vuelta a algunas de las mías, en línea entre ella y una de las tuyas. ¿Juegas en un tablero de verdad? Entonces pon mis fichas y da la vuelta a las que yo diga.",
+  "i_start": "Empiezo yo.",
+  "your_turn": "Te toca.",
+  "you_place": "Pones en {sq} y das la vuelta a {flips}.",
+  "i_place": "Pongo en {sq} y doy la vuelta a {flips}.",
+  "you_pass": "No puedes poner en ningún sitio, así que pasas.",
+  "i_pass": "No puedo poner en ningún sitio, así que paso.",
+  "you_win": "{you} a {me} - ¡ganas tú! ¡Bien jugado! Di juego nuevo para otra.",
+  "i_win": "{me} a {you} - gano yo. ¡Buena partida! Di juego nuevo para otra.",
+  "draw": "{you} a {you} - es empate.",
+  "status": "Tú tienes {you} fichas, yo tengo {me}.",
+  "say_square": "Di una casilla, por ejemplo d3.",
+  "taken": "En {sq} ya hay una ficha.",
+  "no_flip": "{sq} no da la vuelta a ninguna ficha - prueba otra casilla.",
+  "can_place": "Puedes poner en {squares}.",
+  "hint_sq": "Prueba {sq}.",
+  "undone": "He retirado tu última jugada y la mía.",
+  "nothing_to_undo": "No hay nada que deshacer.",
+  "help": "Di la casilla donde pones, como en el ajedrez - d3. Pregunta dónde puedes poner, cuántas fichas tenemos o cuál fue mi jugada; di deshacer para retirar una jugada, o pide una pista."
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "your_turn": "Te toca",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi contra Emkay con la voz. Las casillas se llaman como en el ajedrez, así que una jugada es solo \"d3\" - y Emkay dice a qué fichas da la vuelta. Fácil, normal o difícil. Juega en la pantalla o en tu propio tablero - pon y da la vuelta a las fichas de Emkay como diga. Di \"juega al reversi\".",
+  "examples": [
+   "juega al reversi",
+   "d3",
+   "c cuatro",
+   "dónde puedo poner",
+   "cuál fue tu jugada",
+   "dame una pista",
+   "deshacer",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "discs": "Fichas (tú – Emkay)"
+ }
+}

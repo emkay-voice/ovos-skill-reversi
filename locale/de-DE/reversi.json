@@ -1,0 +1,174 @@
+{
+ "lang": "de",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "eine partie reversi"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "emkay_first": [
+  "du fängst an",
+  "du beginnst",
+  "emkay fängt an"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich sagen"
+ ],
+ "status_q": [
+  "wie viele steine",
+  "spielstand",
+  "status",
+  "wie stehe ich"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "hint": [
+  "ein tipp",
+  "gib mir einen tipp",
+  "hilf mir",
+  "schlag einen zug vor"
+ ],
+ "moves_q": [
+  "wo kann ich setzen",
+  "wo darf ich hin",
+  "welche felder kann ich nehmen",
+  "meine züge"
+ ],
+ "undo": [
+  "zurück",
+  "nimm das zurück",
+  "rückgängig"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Du setzt Schwarz und fängst an; Emkay setzt Weiß. Die Felder heißen wie beim Schach: Spalte a bis h, Reihe 1 bis 8 - sag d3.",
+  "Setz einen Stein so, dass einer oder mehrere von Emkays Steinen in gerader Linie zwischen ihm und einem deiner Steine liegen - waagerecht, senkrecht oder schräg. Diese Steine werden umgedreht.",
+  "Jeder Zug muss mindestens einen Stein umdrehen. Kannst du nicht, musst du passen - und Emkay auch, wenn es nicht kann.",
+  "Kann keiner mehr setzen, ist das Spiel aus: die meisten Steine gewinnen.",
+  "Auf einem echten Brett: setz Emkays Stein und dreh die Steine um, die es sagt. Frag, wo du setzen kannst, sag zurück, oder frag nach einem Tipp."
+ ],
+ "spoken": [
+  [
+   "be",
+   "b"
+  ],
+  [
+   "ce",
+   "c"
+  ],
+  [
+   "de",
+   "d"
+  ],
+  [
+   "ge",
+   "g"
+  ],
+  [
+   "ha",
+   "h"
+  ]
+ ],
+ "say": {
+  "intro": "Willkommen bei Reversi!",
+  "welcome_back": "Willkommen zurück bei Reversi.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Reversi, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "intro_rules": "Du setzt Schwarz, ich setze Weiß. Die Felder heißen wie beim Schach - sag d3. Jeder Stein, den du setzt, muss einige von meinen umdrehen, die in einer Linie zwischen ihm und einem deiner Steine liegen. Spielst du auf einem echten Brett? Dann setz meine Steine und dreh die um, die ich sage.",
+  "i_start": "Ich fange an.",
+  "your_turn": "Du bist dran.",
+  "you_place": "Du setzt auf {sq} und drehst {flips} um.",
+  "i_place": "Ich setze auf {sq} und drehe {flips} um.",
+  "you_pass": "Du kannst nirgends setzen, also passt du.",
+  "i_pass": "Ich kann nirgends setzen, also passe ich.",
+  "you_win": "{you} zu {me} - du gewinnst! Gut gespielt! Sag neues Spiel für noch eins.",
+  "i_win": "{me} zu {you} - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "draw": "{you} zu {you} - unentschieden.",
+  "status": "Du hast {you} Steine, ich habe {me}.",
+  "say_square": "Sag ein Feld, zum Beispiel d3.",
+  "taken": "Auf {sq} liegt schon ein Stein.",
+  "no_flip": "{sq} dreht keine Steine um - versuch ein anderes Feld.",
+  "can_place": "Du kannst auf {squares} setzen.",
+  "hint_sq": "Versuch {sq}.",
+  "undone": "Ich habe deinen letzten Zug und meinen zurückgenommen.",
+  "nothing_to_undo": "Es gibt nichts zurückzunehmen.",
+  "help": "Sag das Feld, auf das du setzt, wie beim Schach - d3. Frag, wo du setzen kannst, wie viele Steine wir haben oder was mein Zug war; sag zurück, um einen Zug zurückzunehmen, oder frag nach einem Tipp."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Du bist dran",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Unentschieden"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi gegen Emkay per Stimme. Die Felder heißen wie beim Schach, also ist ein Zug einfach \"d3\" - und Emkay sagt, welche Steine es umdreht. Leicht, normal oder schwer. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - setz und dreh Emkays Steine, wie es sagt. Sag \"spiele Reversi\".",
+  "examples": [
+   "spiele Reversi",
+   "d3",
+   "c vier",
+   "wo kann ich setzen",
+   "was war dein Zug",
+   "gib mir einen Tipp",
+   "zurück",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "discs": "Steine (du – Emkay)"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "Spillet",
+ "reversi.none": "Intet gemt spil – sig spil for at starte et.",
+ "reversi.playing": "Spillet er i gang nu.",
+ "reversi.play": "Spil på enheden",
+ "reversi.started": "Det starter på enheden.",
+ "reversi.reset": "Start forfra",
+ "reversi.was_reset": "Det gemte spil er væk.",
+ "reversi.confirm_reset": "Smid det gemte spil væk?",
+ "reversi.stop": "Stop spillet",
+ "reversi.settings": "Indstillinger",
+ "reversi.pictures": "Vis billeder",
+ "reversi.layout": "Skærmens retning",
+ "reversi.layout_auto": "Som skærmen står",
+ "reversi.layout_portrait": "Stående",
+ "reversi.layout_landscape": "Liggende",
+ "reversi.discs": "Brikker (dig – Emkay)",
+ "reversi.intro": "Reversi mod Emkay med stemmen. Felterne hedder som i skak, så et træk er bare \"d3\" - og Emkay siger, hvilke brikker den vender. Let, normal eller svær. Spil på skærmen eller på dit eget bræt - læg og vend Emkays brikker, som den siger. Sig \"spil reversi\".",
+ "reversi.rules": "Regler • Du lægger sort og begynder; Emkay lægger hvid. Felterne hedder som i skak: kolonne a til h, række 1 til 8 - sig d3. • Læg en brik, så en eller flere af Emkays brikker ligger på en lige linje mellem den og en af dine - vandret, lodret eller på skrå. De brikker vendes til din farve. • Hvert træk skal vende mindst én brik. Kan du ikke det, melder du pas - og det gør Emkay også, når den ikke kan. • Når ingen af jer kan lægge, er spillet slut: flest brikker vinder. • På et rigtigt bræt: læg Emkays brik og vend de brikker, den siger. Spørg hvor du kan lægge, sig fortryd, eller bed om et tip."
+}

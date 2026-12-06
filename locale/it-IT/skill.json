@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi contro Emkay con la voce. Le case si chiamano come negli scacchi, quindi una mossa è solo \"d3\" - ed Emkay dice quali pedine gira. Facile, normale o difficile. Gioca sullo schermo o sulla tua scacchiera - metti e gira le pedine di Emkay come dice. Di' \"gioca a reversi\".",
+  "examples": [
+    "gioca a reversi",
+    "d3",
+    "c quattro",
+    "dove posso mettere",
+    "qual era la tua mossa",
+    "dammi un suggerimento",
+    "annulla",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

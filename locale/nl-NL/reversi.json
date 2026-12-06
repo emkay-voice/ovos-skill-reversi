@@ -1,0 +1,153 @@
+{
+ "lang": "nl",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "een potje reversi"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "emkay_first": [
+  "jij begint",
+  "begin jij maar",
+  "emkay begint"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen"
+ ],
+ "status_q": [
+  "hoeveel schijven",
+  "stand",
+  "status",
+  "hoe sta ik ervoor"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "hint": [
+  "een tip",
+  "geef me een tip",
+  "help me",
+  "stel een zet voor"
+ ],
+ "moves_q": [
+  "waar kan ik leggen",
+  "waar mag ik leggen",
+  "welke velden kan ik gebruiken",
+  "mijn zetten"
+ ],
+ "undo": [
+  "terug",
+  "neem dat terug",
+  "ongedaan maken"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Jij legt zwart en begint; Emkay legt wit. De velden heten zoals bij schaken: kolom a tot h, rij 1 tot 8 - zeg d3.",
+  "Leg een schijf zo dat een of meer schijven van Emkay op een rechte lijn tussen die schijf en een van jouw schijven liggen - horizontaal, verticaal of schuin. Die schijven worden omgedraaid.",
+  "Elke zet moet minstens één schijf omdraaien. Kun je dat niet, dan pas je - en Emkay ook, als hij niet kan.",
+  "Kan niemand meer leggen, dan is het spel voorbij: de meeste schijven wint.",
+  "Op een echt bord: leg de schijf van Emkay en draai de schijven om die hij zegt. Vraag waar je kunt leggen, zeg terug, of vraag om een tip."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Welkom bij Reversi!",
+  "welcome_back": "Welkom terug bij Reversi.",
+  "bye": "Het spel is bewaard. Zeg speel reversi om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "intro_rules": "Jij legt zwart, ik leg wit. De velden heten zoals bij schaken - zeg d3. Elke schijf die je legt, moet een paar van de mijne omdraaien, die op een lijn tussen die schijf en een van de jouwe liggen. Speel je op een echt bord? Leg dan mijn schijven en draai om wat ik zeg.",
+  "i_start": "Ik begin.",
+  "your_turn": "Jouw beurt.",
+  "you_place": "Je legt op {sq} en draait {flips} om.",
+  "i_place": "Ik leg op {sq} en draai {flips} om.",
+  "you_pass": "Je kunt nergens leggen, dus je past.",
+  "i_pass": "Ik kan nergens leggen, dus ik pas.",
+  "you_win": "{you} tegen {me} - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "i_win": "{me} tegen {you} - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "draw": "{you} elk - gelijkspel.",
+  "status": "Jij hebt {you} schijven, ik heb er {me}.",
+  "say_square": "Zeg een veld, bijvoorbeeld d3.",
+  "taken": "Op {sq} ligt al een schijf.",
+  "no_flip": "{sq} draait geen schijven om - probeer een ander veld.",
+  "can_place": "Je kunt leggen op {squares}.",
+  "hint_sq": "Probeer {sq}.",
+  "undone": "Ik heb jouw laatste zet en de mijne teruggenomen.",
+  "nothing_to_undo": "Er is niets terug te nemen.",
+  "help": "Zeg het veld waar je legt, zoals bij schaken - d3. Vraag waar je kunt leggen, hoeveel schijven we hebben of wat mijn zet was; zeg terug om een zet terug te nemen, of vraag om een tip."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw beurt",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Gelijkspel"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi tegen Emkay met je stem. De velden heten zoals bij schaken, dus een zet is gewoon \"d3\" - en Emkay zegt welke schijven hij omdraait. Makkelijk, normaal of moeilijk. Speel op het scherm of op je eigen bord - leg en draai de schijven van Emkay zoals hij zegt. Zeg \"speel reversi\".",
+  "examples": [
+   "speel reversi",
+   "d3",
+   "c vier",
+   "waar kan ik leggen",
+   "wat was je zet",
+   "geef me een tip",
+   "terug",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "discs": "Schijven (jij – Emkay)"
+ }
+}

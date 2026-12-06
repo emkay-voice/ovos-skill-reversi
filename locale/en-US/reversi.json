@@ -1,0 +1,202 @@
+{
+ "lang": "en",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "a game of reversi"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "emkay_first": [
+  "you start",
+  "you begin",
+  "emkay starts",
+  "you go first"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say"
+ ],
+ "status_q": [
+  "how many discs",
+  "score",
+  "status",
+  "how am i doing"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "hint": [
+  "hint",
+  "a hint",
+  "help me",
+  "suggest a move",
+  "what should i do"
+ ],
+ "moves_q": [
+  "where can i place",
+  "where can i go",
+  "which squares can i use",
+  "my moves"
+ ],
+ "undo": [
+  "undo",
+  "take back",
+  "take that back",
+  "go back"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "You place black and begin; Emkay places white. The squares are named as in chess: column a to h, row 1 to 8 - say d3.",
+  "Place a disc so that one or more of Emkay's discs lie in a straight line between it and a disc of yours - across, up or on the slant. Those discs turn to your colour.",
+  "Every move must turn at least one disc. If you cannot, you pass - and so does Emkay when it cannot.",
+  "When neither can place, the game is over: most discs wins.",
+  "On a real board: place Emkay's disc and turn the discs it says. Ask where you can place, say undo, or ask for a hint."
+ ],
+ "spoken": [
+  [
+   "bee",
+   "b"
+  ],
+  [
+   "be",
+   "b"
+  ],
+  [
+   "see",
+   "c"
+  ],
+  [
+   "sea",
+   "c"
+  ],
+  [
+   "dee",
+   "d"
+  ],
+  [
+   "gee",
+   "g"
+  ],
+  [
+   "aitch",
+   "h"
+  ],
+  [
+   "ate",
+   "8"
+  ],
+  [
+   "for",
+   "4"
+  ],
+  [
+   "too",
+   "2"
+  ],
+  [
+   "won",
+   "1"
+  ]
+ ],
+ "say": {
+  "intro": "Welcome to Reversi!",
+  "welcome_back": "Welcome back to Reversi.",
+  "bye": "The game is saved. Say play reversi to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "intro_rules": "You place black, I place white. The squares are named as in chess - say d3. Every disc you place must turn some of mine, lying in a line between it and one of yours. Playing on a real board? Then place my discs and turn the ones I say.",
+  "i_start": "I begin.",
+  "your_turn": "Your turn.",
+  "you_place": "You place on {sq} and turn {flips}.",
+  "i_place": "I place on {sq} and turn {flips}.",
+  "you_pass": "You cannot place anywhere, so you pass.",
+  "i_pass": "I cannot place anywhere, so I pass.",
+  "you_win": "{you} against {me} - you win! Well played! Say new game for another.",
+  "i_win": "{me} against {you} - I win. Good game! Say new game for another.",
+  "draw": "{you} each - it is a draw.",
+  "status": "You have {you} discs, I have {me}.",
+  "say_square": "Say a square, for example d3.",
+  "taken": "{sq} is taken.",
+  "no_flip": "{sq} turns no discs - try another square.",
+  "can_place": "You can place on {squares}.",
+  "hint_sq": "Try {sq}.",
+  "undone": "I took back your last move and mine.",
+  "nothing_to_undo": "There is nothing to take back.",
+  "help": "Say the square you place on, as in chess - d3. Ask where you can place, how many discs we have, or what my move was; say undo to take a move back, or ask for a hint."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your turn",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi against Emkay, by voice. The squares are named as in chess, so a move is just \"d3\" - and Emkay says the discs it turns. Easy, normal or hard. Play on the screen or on your own board - place and turn Emkay's discs as it says. Say \"play reversi\".",
+  "examples": [
+   "play reversi",
+   "d3",
+   "c four",
+   "where can i place",
+   "what was your move",
+   "give me a hint",
+   "undo",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "discs": "Discs (you – Emkay)"
+ }
+}

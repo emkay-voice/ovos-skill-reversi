@@ -1,0 +1,173 @@
+{
+ "lang": "fr",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "une partie de reversi"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "emkay_first": [
+  "tu commences",
+  "commence toi",
+  "emkay commence"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dis"
+ ],
+ "status_q": [
+  "combien de pions",
+  "le score",
+  "statut",
+  "où j'en suis"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "qu'est-ce que tu as fait",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "hint": [
+  "un indice",
+  "donne-moi un indice",
+  "aide-moi",
+  "propose un coup"
+ ],
+ "moves_q": [
+  "où puis-je jouer",
+  "où je peux jouer",
+  "quelles cases puis-je prendre",
+  "mes coups"
+ ],
+ "undo": [
+  "annule",
+  "reprends",
+  "retour"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Tu poses les noirs et tu commences ; Emkay pose les blancs. Les cases se nomment comme aux échecs : colonne a à h, rangée 1 à 8 - dis d3.",
+  "Pose un pion de sorte qu'un ou plusieurs pions d'Emkay soient alignés entre lui et un de tes pions - à l'horizontale, à la verticale ou en diagonale. Ces pions sont retournés.",
+  "Chaque coup doit retourner au moins un pion. Si tu ne peux pas, tu passes - Emkay aussi, quand il ne peut pas.",
+  "Quand personne ne peut plus poser, la partie est finie : le plus de pions gagne.",
+  "Sur un vrai plateau : pose le pion d'Emkay et retourne ceux qu'il dit. Demande où tu peux jouer, dis annule, ou demande un indice."
+ ],
+ "spoken": [
+  [
+   "bé",
+   "b"
+  ],
+  [
+   "cé",
+   "c"
+  ],
+  [
+   "dé",
+   "d"
+  ],
+  [
+   "gé",
+   "g"
+  ],
+  [
+   "ache",
+   "h"
+  ]
+ ],
+ "say": {
+  "intro": "Bienvenue au Reversi !",
+  "welcome_back": "Bon retour au Reversi.",
+  "bye": "La partie est sauvegardée. Dis joue au reversi pour continuer.",
+  "list": "{items} et {last}",
+  "none": "aucun",
+  "intro_rules": "Tu poses les noirs, moi les blancs. Les cases se nomment comme aux échecs - dis d3. Chaque pion que tu poses doit retourner quelques-uns des miens, alignés entre lui et un des tiens. Tu joues sur un vrai plateau ? Alors pose mes pions et retourne ceux que je dis.",
+  "i_start": "Je commence.",
+  "your_turn": "À toi.",
+  "you_place": "Tu poses en {sq} et tu retournes {flips}.",
+  "i_place": "Je pose en {sq} et je retourne {flips}.",
+  "you_pass": "Tu ne peux poser nulle part, alors tu passes.",
+  "i_pass": "Je ne peux poser nulle part, alors je passe.",
+  "you_win": "{you} contre {me} - tu gagnes ! Bien joué ! Dis nouvelle partie pour en refaire une.",
+  "i_win": "{me} contre {you} - je gagne. Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "draw": "{you} partout - match nul.",
+  "status": "Tu as {you} pions, j'en ai {me}.",
+  "say_square": "Dis une case, par exemple d3.",
+  "taken": "Il y a déjà un pion en {sq}.",
+  "no_flip": "{sq} ne retourne aucun pion - essaie une autre case.",
+  "can_place": "Tu peux poser en {squares}.",
+  "hint_sq": "Essaie {sq}.",
+  "undone": "J'ai repris ton dernier coup et le mien.",
+  "nothing_to_undo": "Il n'y a rien à reprendre.",
+  "help": "Dis la case où tu poses, comme aux échecs - d3. Demande où tu peux jouer, combien de pions on a, ou quel était mon coup ; dis annule pour reprendre un coup, ou demande un indice."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "your_turn": "À toi",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Match nul"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Le Reversi contre Emkay, à la voix. Les cases se nomment comme aux échecs, alors un coup, c'est juste \"d3\" - et Emkay dit quels pions il retourne. Facile, normal ou difficile. Joue à l'écran ou sur ton propre plateau - pose et retourne les pions d'Emkay comme il le dit. Dis \"joue au reversi\".",
+  "examples": [
+   "joue au reversi",
+   "d3",
+   "c quatre",
+   "où puis-je jouer",
+   "quel était ton coup",
+   "donne-moi un indice",
+   "annule",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "discs": "Pions (toi – Emkay)"
+ }
+}

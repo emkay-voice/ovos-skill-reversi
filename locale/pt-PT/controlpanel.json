@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "O jogo",
+ "reversi.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "reversi.playing": "O jogo está a decorrer.",
+ "reversi.play": "Jogar no dispositivo",
+ "reversi.started": "Começa no dispositivo.",
+ "reversi.reset": "Começar de novo",
+ "reversi.was_reset": "O jogo guardado foi apagado.",
+ "reversi.confirm_reset": "Apagar o jogo guardado?",
+ "reversi.stop": "Parar o jogo",
+ "reversi.settings": "Definições",
+ "reversi.pictures": "Mostrar imagens",
+ "reversi.layout": "Orientação do ecrã",
+ "reversi.layout_auto": "Como o ecrã está",
+ "reversi.layout_portrait": "Retrato",
+ "reversi.layout_landscape": "Paisagem",
+ "reversi.discs": "Peças (tu – Emkay)",
+ "reversi.intro": "Reversi contra a Emkay com a voz. As casas têm nome como no xadrez, por isso uma jogada é só \"d3\" - e a Emkay diz que peças vira. Fácil, normal ou difícil. Joga no ecrã ou no teu próprio tabuleiro - põe e vira as peças da Emkay como ela disser. Diz \"jogar reversi\".",
+ "reversi.rules": "Regras • Tu pões as pretas e começas; a Emkay põe as brancas. As casas têm nome como no xadrez: coluna a a h, fila 1 a 8 - diz d3. • Põe uma peça de forma que uma ou mais peças da Emkay fiquem em linha reta entre ela e uma peça tua - na horizontal, na vertical ou na diagonal. Essas peças são viradas. • Cada jogada tem de virar pelo menos uma peça. Se não puderes, passas - e a Emkay também, quando não puder. • Quando ninguém puder pôr, o jogo acaba: ganha quem tiver mais peças. • Num tabuleiro a sério: põe a peça da Emkay e vira as que ela disser. Pergunta onde podes pôr, diz desfazer, ou pede uma dica."
+}

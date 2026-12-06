@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "The game",
+ "reversi.none": "No saved game – say play to start one.",
+ "reversi.playing": "The game is on now.",
+ "reversi.play": "Play on the device",
+ "reversi.started": "It starts on the device.",
+ "reversi.reset": "Start over",
+ "reversi.was_reset": "The saved game is gone.",
+ "reversi.confirm_reset": "Throw away the saved game?",
+ "reversi.stop": "Stop the game",
+ "reversi.settings": "Settings",
+ "reversi.pictures": "Show pictures",
+ "reversi.layout": "Screen layout",
+ "reversi.layout_auto": "As the screen stands",
+ "reversi.layout_portrait": "Portrait",
+ "reversi.layout_landscape": "Landscape",
+ "reversi.discs": "Discs (you – Emkay)",
+ "reversi.intro": "Reversi against Emkay, by voice. The squares are named as in chess, so a move is just \"d3\" - and Emkay says the discs it turns. Easy, normal or hard. Play on the screen or on your own board - place and turn Emkay's discs as it says. Say \"play reversi\".",
+ "reversi.rules": "Rules • You place black and begin; Emkay places white. The squares are named as in chess: column a to h, row 1 to 8 - say d3. • Place a disc so that one or more of Emkay's discs lie in a straight line between it and a disc of yours - across, up or on the slant. Those discs turn to your colour. • Every move must turn at least one disc. If you cannot, you pass - and so does Emkay when it cannot. • When neither can place, the game is over: most discs wins. • On a real board: place Emkay's disc and turn the discs it says. Ask where you can place, say undo, or ask for a hint."
+}

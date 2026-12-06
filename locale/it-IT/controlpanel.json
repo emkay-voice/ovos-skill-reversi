@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "La partita",
+ "reversi.none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+ "reversi.playing": "La partita è in corso.",
+ "reversi.play": "Gioca sul dispositivo",
+ "reversi.started": "Parte sul dispositivo.",
+ "reversi.reset": "Ricomincia",
+ "reversi.was_reset": "La partita salvata è stata eliminata.",
+ "reversi.confirm_reset": "Eliminare la partita salvata?",
+ "reversi.stop": "Ferma la partita",
+ "reversi.settings": "Impostazioni",
+ "reversi.pictures": "Mostra immagini",
+ "reversi.layout": "Orientamento dello schermo",
+ "reversi.layout_auto": "Come sta lo schermo",
+ "reversi.layout_portrait": "Verticale",
+ "reversi.layout_landscape": "Orizzontale",
+ "reversi.discs": "Pedine (tu – Emkay)",
+ "reversi.intro": "Reversi contro Emkay con la voce. Le case si chiamano come negli scacchi, quindi una mossa è solo \"d3\" - ed Emkay dice quali pedine gira. Facile, normale o difficile. Gioca sullo schermo o sulla tua scacchiera - metti e gira le pedine di Emkay come dice. Di' \"gioca a reversi\".",
+ "reversi.rules": "Regole • Tu metti il nero e cominci; Emkay mette il bianco. Le case si chiamano come negli scacchi: colonna da a a h, riga da 1 a 8 - di' d3. • Metti una pedina in modo che una o più pedine di Emkay stiano in linea retta tra essa e una tua pedina - in orizzontale, in verticale o in diagonale. Quelle pedine si girano. • Ogni mossa deve girare almeno una pedina. Se non puoi, passi - e anche Emkay, quando non può. • Quando nessuno può più mettere, la partita è finita: vince chi ha più pedine. • Su una scacchiera vera: metti la pedina di Emkay e gira quelle che dice. Chiedi dove puoi mettere, di' annulla, o chiedi un suggerimento."
+}

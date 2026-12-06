@@ -1,0 +1,152 @@
+{
+ "lang": "ca",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "una partida de reversi"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "comences tu",
+  "comença tu",
+  "emkay comença"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de dir"
+ ],
+ "status_q": [
+  "quantes fitxes",
+  "marcador",
+  "estat",
+  "com vaig"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has fet",
+  "quina ha estat la teva jugada",
+  "la teva jugada"
+ ],
+ "hint": [
+  "una pista",
+  "dona'm una pista",
+  "ajuda'm",
+  "suggereix una jugada"
+ ],
+ "moves_q": [
+  "on puc posar",
+  "on puc jugar",
+  "quines caselles puc fer servir",
+  "les meves jugades"
+ ],
+ "undo": [
+  "desfés",
+  "enrere"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Tu poses negres i comences; l'Emkay posa blanques. Les caselles es diuen com als escacs: columna a a h, fila 1 a 8 - digues d3.",
+  "Posa una fitxa de manera que una o més fitxes de l'Emkay quedin en línia recta entre ella i una fitxa teva - en horitzontal, en vertical o en diagonal. Aquestes fitxes es giren.",
+  "Cada jugada ha de girar almenys una fitxa. Si no pots, passes - i l'Emkay també, quan no pot.",
+  "Quan ningú pot posar, la partida s'acaba: guanya qui té més fitxes.",
+  "En un tauler de veritat: posa la fitxa de l'Emkay i gira les que digui. Pregunta on pots posar, digues desfés, o demana una pista."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Benvingut al Reversi!",
+  "welcome_back": "Benvingut de nou al Reversi.",
+  "bye": "La partida està desada. Digues juga a reversi per continuar.",
+  "list": "{items} i {last}",
+  "none": "cap",
+  "intro_rules": "Tu poses negres, jo blanques. Les caselles es diuen com als escacs - digues d3. Cada fitxa que poses ha de girar-ne algunes de les meves, en línia entre ella i una de les teves. Jugues en un tauler de veritat? Doncs posa les meves fitxes i gira les que jo digui.",
+  "i_start": "Començo jo.",
+  "your_turn": "Et toca.",
+  "you_place": "Poses a {sq} i gires {flips}.",
+  "i_place": "Poso a {sq} i giro {flips}.",
+  "you_pass": "No pots posar enlloc, així que passes.",
+  "i_pass": "No puc posar enlloc, així que passo.",
+  "you_win": "{you} a {me} - guanyes tu! Ben jugat! Digues joc nou per una altra.",
+  "i_win": "{me} a {you} - guanyo jo. Bona partida! Digues joc nou per una altra.",
+  "draw": "{you} a {you} - és empat.",
+  "status": "Tu tens {you} fitxes, jo en tinc {me}.",
+  "say_square": "Digues una casella, per exemple d3.",
+  "taken": "A {sq} ja hi ha una fitxa.",
+  "no_flip": "{sq} no gira cap fitxa - prova una altra casella.",
+  "can_place": "Pots posar a {squares}.",
+  "hint_sq": "Prova {sq}.",
+  "undone": "He retirat la teva última jugada i la meva.",
+  "nothing_to_undo": "No hi ha res a desfer.",
+  "help": "Digues la casella on poses, com als escacs - d3. Pregunta on pots posar, quantes fitxes tenim o quina ha estat la meva jugada; digues desfés per retirar una jugada, o demana una pista."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Et toca",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Empat"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi contra l'Emkay amb la veu. Les caselles es diuen com als escacs, així que una jugada és només \"d3\" - i l'Emkay diu quines fitxes gira. Fàcil, normal o difícil. Juga a la pantalla o al teu tauler - posa i gira les fitxes de l'Emkay com digui. Digues \"juga a reversi\".",
+  "examples": [
+   "juga a reversi",
+   "d3",
+   "c quatre",
+   "on puc posar",
+   "quina ha estat la teva jugada",
+   "dona'm una pista",
+   "desfés",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "discs": "Fitxes (tu – Emkay)"
+ }
+}

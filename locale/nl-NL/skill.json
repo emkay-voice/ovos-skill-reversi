@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi tegen Emkay met je stem. De velden heten zoals bij schaken, dus een zet is gewoon \"d3\" - en Emkay zegt welke schijven hij omdraait. Makkelijk, normaal of moeilijk. Speel op het scherm of op je eigen bord - leg en draai de schijven van Emkay zoals hij zegt. Zeg \"speel reversi\".",
+  "examples": [
+    "speel reversi",
+    "d3",
+    "c vier",
+    "waar kan ik leggen",
+    "wat was je zet",
+    "geef me een tip",
+    "terug",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

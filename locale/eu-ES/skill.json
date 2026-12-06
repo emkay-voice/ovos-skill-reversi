@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-reversi.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-reversi",
+  "package_name": "ovos-skill-reversi",
+  "pip_spec": "ovos-skill-reversi",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Reversi",
+  "description": "Reversi Emkayren aurka ahotsez. Laukiek xakean bezalako izenak dituzte, beraz mugimendu bat \"d3\" besterik ez da - eta Emkayk esaten du zein fitxari ematen dien buelta. Erraza, normala edo zaila. Jokatu pantailan edo zure taulan - jarri eta eman buelta Emkayren fitxei berak esan bezala. Esan \"jokatu reversi\".",
+  "examples": [
+    "jokatu reversi",
+    "d3",
+    "c lau",
+    "non jar dezaket",
+    "zein izan da zure mugimendua",
+    "eman aholku bat",
+    "desegin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png"
+}

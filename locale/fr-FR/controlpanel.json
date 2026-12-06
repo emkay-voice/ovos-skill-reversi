@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "La partie",
+ "reversi.none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+ "reversi.playing": "La partie est en cours.",
+ "reversi.play": "Jouer sur l'appareil",
+ "reversi.started": "Elle démarre sur l'appareil.",
+ "reversi.reset": "Recommencer",
+ "reversi.was_reset": "La partie sauvegardée est supprimée.",
+ "reversi.confirm_reset": "Supprimer la partie sauvegardée ?",
+ "reversi.stop": "Arrêter la partie",
+ "reversi.settings": "Réglages",
+ "reversi.pictures": "Afficher les images",
+ "reversi.layout": "Orientation de l'écran",
+ "reversi.layout_auto": "Comme l'écran est posé",
+ "reversi.layout_portrait": "Portrait",
+ "reversi.layout_landscape": "Paysage",
+ "reversi.discs": "Pions (toi – Emkay)",
+ "reversi.intro": "Le Reversi contre Emkay, à la voix. Les cases se nomment comme aux échecs, alors un coup, c'est juste \"d3\" - et Emkay dit quels pions il retourne. Facile, normal ou difficile. Joue à l'écran ou sur ton propre plateau - pose et retourne les pions d'Emkay comme il le dit. Dis \"joue au reversi\".",
+ "reversi.rules": "Règles • Tu poses les noirs et tu commences ; Emkay pose les blancs. Les cases se nomment comme aux échecs : colonne a à h, rangée 1 à 8 - dis d3. • Pose un pion de sorte qu'un ou plusieurs pions d'Emkay soient alignés entre lui et un de tes pions - à l'horizontale, à la verticale ou en diagonale. Ces pions sont retournés. • Chaque coup doit retourner au moins un pion. Si tu ne peux pas, tu passes - Emkay aussi, quand il ne peut pas. • Quand personne ne peut plus poser, la partie est finie : le plus de pions gagne. • Sur un vrai plateau : pose le pion d'Emkay et retourne ceux qu'il dit. Demande où tu peux jouer, dis annule, ou demande un indice."
+}

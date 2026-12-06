@@ -1,0 +1,150 @@
+{
+ "lang": "it",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "una partita a reversi"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "emkay_first": [
+  "comincia tu",
+  "inizia tu",
+  "emkay comincia"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire"
+ ],
+ "status_q": [
+  "quante pedine",
+  "punteggio",
+  "stato",
+  "come sto andando"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "hint": [
+  "un suggerimento",
+  "dammi un suggerimento",
+  "aiutami",
+  "suggerisci una mossa"
+ ],
+ "moves_q": [
+  "dove posso mettere",
+  "dove posso giocare",
+  "quali case posso usare",
+  "le mie mosse"
+ ],
+ "undo": [
+  "annulla",
+  "indietro"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Tu metti il nero e cominci; Emkay mette il bianco. Le case si chiamano come negli scacchi: colonna da a a h, riga da 1 a 8 - di' d3.",
+  "Metti una pedina in modo che una o più pedine di Emkay stiano in linea retta tra essa e una tua pedina - in orizzontale, in verticale o in diagonale. Quelle pedine si girano.",
+  "Ogni mossa deve girare almeno una pedina. Se non puoi, passi - e anche Emkay, quando non può.",
+  "Quando nessuno può più mettere, la partita è finita: vince chi ha più pedine.",
+  "Su una scacchiera vera: metti la pedina di Emkay e gira quelle che dice. Chiedi dove puoi mettere, di' annulla, o chiedi un suggerimento."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Benvenuto a Reversi!",
+  "welcome_back": "Bentornato a Reversi.",
+  "bye": "La partita è salvata. Di' gioca a reversi per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuna",
+  "intro_rules": "Tu metti il nero, io il bianco. Le case si chiamano come negli scacchi - di' d3. Ogni pedina che metti deve girarne alcune delle mie, in linea tra essa e una delle tue. Giochi su una scacchiera vera? Allora metti le mie pedine e gira quelle che dico.",
+  "i_start": "Comincio io.",
+  "your_turn": "Tocca a te.",
+  "you_place": "Metti in {sq} e giri {flips}.",
+  "i_place": "Metto in {sq} e giro {flips}.",
+  "you_pass": "Non puoi mettere da nessuna parte, quindi passi.",
+  "i_pass": "Non posso mettere da nessuna parte, quindi passo.",
+  "you_win": "{you} a {me} - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "i_win": "{me} a {you} - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "draw": "{you} pari - è patta.",
+  "status": "Tu hai {you} pedine, io ne ho {me}.",
+  "say_square": "Di' una casa, per esempio d3.",
+  "taken": "In {sq} c'è già una pedina.",
+  "no_flip": "{sq} non gira nessuna pedina - prova un'altra casa.",
+  "can_place": "Puoi mettere in {squares}.",
+  "hint_sq": "Prova {sq}.",
+  "undone": "Ho ripreso la tua ultima mossa e la mia.",
+  "nothing_to_undo": "Non c'è niente da riprendere.",
+  "help": "Di' la casa dove metti, come negli scacchi - d3. Chiedi dove puoi mettere, quante pedine abbiamo o qual era la mia mossa; di' annulla per riprendere una mossa, o chiedi un suggerimento."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi contro Emkay con la voce. Le case si chiamano come negli scacchi, quindi una mossa è solo \"d3\" - ed Emkay dice quali pedine gira. Facile, normale o difficile. Gioca sullo schermo o sulla tua scacchiera - metti e gira le pedine di Emkay come dice. Di' \"gioca a reversi\".",
+  "examples": [
+   "gioca a reversi",
+   "d3",
+   "c quattro",
+   "dove posso mettere",
+   "qual era la tua mossa",
+   "dammi un suggerimento",
+   "annulla",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "discs": "Pedine (tu – Emkay)"
+ }
+}

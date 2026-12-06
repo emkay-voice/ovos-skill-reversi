@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "Spillet",
+ "reversi.none": "Ingen lagret spill – si spill for å starte et.",
+ "reversi.playing": "Spillet er i gang nå.",
+ "reversi.play": "Spill på enheten",
+ "reversi.started": "Det starter på enheten.",
+ "reversi.reset": "Begynn på nytt",
+ "reversi.was_reset": "Det lagrede spillet er borte.",
+ "reversi.confirm_reset": "Kaste det lagrede spillet?",
+ "reversi.stop": "Stopp spillet",
+ "reversi.settings": "Innstillinger",
+ "reversi.pictures": "Vis bilder",
+ "reversi.layout": "Skjermretning",
+ "reversi.layout_auto": "Slik skjermen står",
+ "reversi.layout_portrait": "Stående",
+ "reversi.layout_landscape": "Liggende",
+ "reversi.discs": "Brikker (du – Emkay)",
+ "reversi.intro": "Reversi mot Emkay med stemmen. Feltene heter som i sjakk, så et trekk er bare \"d3\" - og Emkay sier hvilke brikker den snur. Lett, normal eller vanskelig. Spill på skjermen eller på ditt eget brett - legg og snu Emkays brikker slik den sier. Si \"spill reversi\".",
+ "reversi.rules": "Regler • Du legger svart og begynner; Emkay legger hvit. Feltene heter som i sjakk: kolonne a til h, rad 1 til 8 - si d3. • Legg en brikke slik at en eller flere av Emkays brikker ligger på en rett linje mellom den og en av dine - vannrett, loddrett eller på skrå. De brikkene snus. • Hvert trekk må snu minst én brikke. Kan du ikke det, melder du pass - og det gjør Emkay også når den ikke kan. • Når ingen kan legge, er spillet slutt: flest brikker vinner. • På et ekte brett: legg Emkays brikke og snu brikkene den sier. Spør hvor du kan legge, si angre, eller be om et tips."
+}

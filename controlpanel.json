@@ -1,0 +1,95 @@
+{
+ "controlpanel": 1,
+ "id": "reversi",
+ "title": "reversi.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.reversi.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "reversi.intro"
+  },
+  {
+   "type": "text",
+   "text": "reversi.rules"
+  },
+  {
+   "type": "status",
+   "heading": "reversi.game",
+   "query": "ovos.reversi.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "reversi.none",
+     "when": "!saved"
+    },
+    {
+     "text": "reversi.playing",
+     "when": "playing"
+    },
+    {
+     "label": "reversi.discs",
+     "value": "{discs}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "reversi.play",
+     "send": "ovos.reversi.start",
+     "done": "reversi.started",
+     "when": "!playing"
+    },
+    {
+     "label": "reversi.reset",
+     "send": "ovos.reversi.reset",
+     "done": "reversi.was_reset",
+     "when": "saved",
+     "confirm": "reversi.confirm_reset"
+    },
+    {
+     "label": "reversi.stop",
+     "send": "ovos.reversi.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "reversi.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "reversi.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "reversi.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "reversi.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "reversi.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "reversi.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

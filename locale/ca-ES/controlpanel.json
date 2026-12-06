@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "La partida",
+ "reversi.none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+ "reversi.playing": "La partida està en curs.",
+ "reversi.play": "Juga al dispositiu",
+ "reversi.started": "Comença al dispositiu.",
+ "reversi.reset": "Torna a començar",
+ "reversi.was_reset": "La partida desada s'ha esborrat.",
+ "reversi.confirm_reset": "Esborrar la partida desada?",
+ "reversi.stop": "Para la partida",
+ "reversi.settings": "Configuració",
+ "reversi.pictures": "Mostra imatges",
+ "reversi.layout": "Orientació de la pantalla",
+ "reversi.layout_auto": "Segons la pantalla",
+ "reversi.layout_portrait": "Vertical",
+ "reversi.layout_landscape": "Horitzontal",
+ "reversi.discs": "Fitxes (tu – Emkay)",
+ "reversi.intro": "Reversi contra l'Emkay amb la veu. Les caselles es diuen com als escacs, així que una jugada és només \"d3\" - i l'Emkay diu quines fitxes gira. Fàcil, normal o difícil. Juga a la pantalla o al teu tauler - posa i gira les fitxes de l'Emkay com digui. Digues \"juga a reversi\".",
+ "reversi.rules": "Regles • Tu poses negres i comences; l'Emkay posa blanques. Les caselles es diuen com als escacs: columna a a h, fila 1 a 8 - digues d3. • Posa una fitxa de manera que una o més fitxes de l'Emkay quedin en línia recta entre ella i una fitxa teva - en horitzontal, en vertical o en diagonal. Aquestes fitxes es giren. • Cada jugada ha de girar almenys una fitxa. Si no pots, passes - i l'Emkay també, quan no pot. • Quan ningú pot posar, la partida s'acaba: guanya qui té més fitxes. • En un tauler de veritat: posa la fitxa de l'Emkay i gira les que digui. Pregunta on pots posar, digues desfés, o demana una pista."
+}

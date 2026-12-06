@@ -1,0 +1,21 @@
+{
+ "reversi.title": "Reversi",
+ "reversi.game": "A partida",
+ "reversi.none": "Non hai partida gardada – di xoga para comezar unha.",
+ "reversi.playing": "A partida está en curso.",
+ "reversi.play": "Xogar no dispositivo",
+ "reversi.started": "Comeza no dispositivo.",
+ "reversi.reset": "Comezar de novo",
+ "reversi.was_reset": "A partida gardada borrouse.",
+ "reversi.confirm_reset": "Borrar a partida gardada?",
+ "reversi.stop": "Parar a partida",
+ "reversi.settings": "Axustes",
+ "reversi.pictures": "Amosar imaxes",
+ "reversi.layout": "Orientación da pantalla",
+ "reversi.layout_auto": "Segundo a pantalla",
+ "reversi.layout_portrait": "Vertical",
+ "reversi.layout_landscape": "Horizontal",
+ "reversi.discs": "Fichas (ti – Emkay)",
+ "reversi.intro": "Reversi contra Emkay coa voz. As casas chámanse como no xadrez, así que unha xogada é só \"d3\" - e Emkay di a que fichas lles dá a volta. Fácil, normal ou difícil. Xoga na pantalla ou no teu taboleiro - pon e dálle a volta ás fichas de Emkay como diga. Di \"xoga ao reversi\".",
+ "reversi.rules": "Regras • Ti pos as negras e comezas; Emkay pon as brancas. As casas chámanse como no xadrez: columna a a h, fila 1 a 8 - di d3. • Pon unha ficha de xeito que unha ou máis fichas de Emkay queden en liña recta entre ela e unha ficha túa - en horizontal, en vertical ou en diagonal. Esas fichas dánse a volta. • Cada xogada ten que darlle a volta polo menos a unha ficha. Se non podes, pasas - e Emkay tamén, cando non pode. • Cando ninguén pode poñer, a partida remata: gaña quen teña máis fichas. • Nun taboleiro de verdade: pon a ficha de Emkay e dálle a volta ás que diga. Pregunta onde podes poñer, di desfacer, ou pide unha pista."
+}

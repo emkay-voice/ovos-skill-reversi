@@ -1,0 +1,151 @@
+{
+ "lang": "eu",
+ "title": "Reversi",
+ "names": [
+  "reversi",
+  "reversi partida bat"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "emkay_first": [
+  "zu hasi",
+  "hasi zu",
+  "emkay hasten da"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut"
+ ],
+ "status_q": [
+  "zenbat fitxa",
+  "markagailua",
+  "egoera",
+  "nola noa"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "hint": [
+  "aholku bat",
+  "eman aholku bat",
+  "lagundu",
+  "proposatu mugimendu bat"
+ ],
+ "moves_q": [
+  "non jar dezaket",
+  "non jokatu dezaket",
+  "zein lauki erabil ditzaket",
+  "nire mugimenduak"
+ ],
+ "undo": [
+  "desegin",
+  "atzera"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Zuk beltzak jartzen dituzu eta zu hasten zara; Emkayk zuriak. Laukiek xakean bezalako izenak dituzte: zutabea a-tik h-ra, errenkada 1etik 8ra - esan d3.",
+  "Jarri fitxa bat Emkayren fitxa bat edo gehiago lerro zuzenean geratzeko hura eta zure fitxa baten artean - horizontalean, bertikalean edo diagonalean. Fitxa horiei buelta ematen zaie.",
+  "Mugimendu bakoitzak gutxienez fitxa bati eman behar dio buelta. Ezin baduzu, pasatu egiten duzu - eta Emkayk ere bai, ezin duenean.",
+  "Inork ezin duenean jarri, jokoa amaitzen da: fitxa gehien dituenak irabazten du.",
+  "Benetako taula batean: jarri Emkayren fitxa eta eman buelta berak esandakoei. Galdetu non jar dezakezun, esan desegin, edo eskatu aholku bat."
+ ],
+ "spoken": [],
+ "say": {
+  "intro": "Ongi etorri Reversira!",
+  "welcome_back": "Ongi etorri berriro Reversira.",
+  "bye": "Jokoa gordeta dago. Esan jokatu reversi jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "intro_rules": "Zuk beltzak jartzen dituzu, nik zuriak. Laukiek xakean bezalako izenak dituzte - esan d3. Jartzen duzun fitxa bakoitzak nire batzuei eman behar die buelta, hura eta zure baten artean lerroan daudenei. Benetako taula batean ari zara? Orduan jarri nire fitxak eta eman buelta nik esandakoei.",
+  "i_start": "Ni hasten naiz.",
+  "your_turn": "Zure txanda.",
+  "you_place": "{sq}n jartzen duzu eta hauei ematen diezu buelta: {flips}.",
+  "i_place": "{sq}n jartzen dut eta hauei ematen diet buelta: {flips}.",
+  "you_pass": "Ezin duzu inon jarri, beraz pasatu egiten duzu.",
+  "i_pass": "Ezin dut inon jarri, beraz pasatu egiten dut.",
+  "you_win": "{you} - {me} - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "i_win": "{me} - {you} - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "draw": "{you} - {you} - berdinketa.",
+  "status": "Zuk {you} fitxa dituzu, nik {me}.",
+  "say_square": "Esan lauki bat, adibidez d3.",
+  "taken": "{sq}n badago fitxa bat dagoeneko.",
+  "no_flip": "{sq}k ez dio fitxa bati ere buelta ematen - saiatu beste lauki batekin.",
+  "can_place": "Hemen jar dezakezu: {squares}.",
+  "hint_sq": "Saiatu {sq}.",
+  "undone": "Zure azken mugimendua eta nirea desegin ditut.",
+  "nothing_to_undo": "Ez dago ezer desegiteko.",
+  "help": "Esan non jartzen duzun, xakean bezala - d3. Galdetu non jar dezakezun, zenbat fitxa ditugun edo zein izan den nire mugimendua; esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Reversi",
+  "description": "Reversi Emkayren aurka ahotsez. Laukiek xakean bezalako izenak dituzte, beraz mugimendu bat \"d3\" besterik ez da - eta Emkayk esaten du zein fitxari ematen dien buelta. Erraza, normala edo zaila. Jokatu pantailan edo zure taulan - jarri eta eman buelta Emkayren fitxei berak esan bezala. Esan \"jokatu reversi\".",
+  "examples": [
+   "jokatu reversi",
+   "d3",
+   "c lau",
+   "non jar dezaket",
+   "zein izan da zure mugimendua",
+   "eman aholku bat",
+   "desegin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Reversi",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "discs": "Fitxak (zu – Emkay)"
+ }
+}
