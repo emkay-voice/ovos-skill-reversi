@@ -17,5 +17,7 @@
  "reversi.layout_landscape": "Liggande",
  "reversi.discs": "Brickor (du – Emkay)",
  "reversi.intro": "Reversi mot Emkay med rösten. Rutorna heter som i schack, så ett drag är bara \"d3\" - och Emkay säger vilka brickor den vänder. Lätt, normal eller svår. Spela på skärmen eller på ditt eget bräde - lägg och vänd Emkays brickor som den säger. Säg \"spela reversi\".",
- "reversi.rules": "Regler • Du lägger svart och börjar; Emkay lägger vit. Rutorna heter som i schack: kolumn a till h, rad 1 till 8 - säg d3. • Lägg en bricka så att en eller flera av Emkays brickor ligger på en rak linje mellan den och en av dina - vågrätt, lodrätt eller snett. De brickorna vänds. • Varje drag måste vända minst en bricka. Kan du inte det, passar du - och det gör Emkay också när den inte kan. • När ingen kan lägga är spelet slut: flest brickor vinner. • På ett riktigt bräde: lägg Emkays bricka och vänd de brickor den säger. Fråga var du kan lägga, säg ångra, eller be om ett tips."
+ "reversi.rules": "Regler • Du lägger svart och börjar; Emkay lägger vit. Rutorna heter som i schack: kolumn a till h, rad 1 till 8 - säg d3. • Lägg en bricka så att en eller flera av Emkays brickor ligger på en rak linje mellan den och en av dina - vågrätt, lodrätt eller snett. De brickorna vänds. • Varje drag måste vända minst en bricka. Kan du inte det, passar du - och det gör Emkay också när den inte kan. • När ingen kan lägga är spelet slut: flest brickor vinner. • På ett riktigt bräde: lägg Emkays bricka och vänd de brickor den säger. Fråga var du kan lägga, säg ångra, eller be om ett tips.",
+ "reversi.answer_seconds": "Betänketid (sekunder)",
+ "reversi.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }
