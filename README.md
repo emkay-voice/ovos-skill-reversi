@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#166534' width='50' height='50' style='vertical-align:bottom'/> Reversi
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/icon.png' card_color='#166534' width='50' height='50' style='vertical-align:bottom'/> Reversi
 
 **Reversi against Emkay, by voice.** The squares are named as in chess – column a to h, row 1 to 8 –
 so a move is just *"d3"*. You place black, Emkay places white and tells the square and every disc it
@@ -6,7 +6,7 @@ turns, so you can play on the screen – or on your own board, and place and tur
 says. Easy, normal or hard; you start, or Emkay does. Made for [Emkay](https://emkay.ai), works on
 any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Reversi on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Reversi on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/screenshot.png' alt='Reversi on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-reversi/main/screenshot-portrait.png' alt='Reversi on a standing screen' height='300'/>
 
 ## Examples
 
