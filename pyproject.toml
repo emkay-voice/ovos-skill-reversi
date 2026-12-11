@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-reversi"
-version = "0.1.0a4"
+version = "0.1.0a5"
 description = "Reversi against Emkay, by voice"
 readme = "README.md"
 license = {text = "Apache-2.0"}
